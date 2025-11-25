@@ -61,14 +61,14 @@ images/
 plots/
 figures/
 
-# Model files (large binary files)
-*.pkl
-*.h5
-*.hdf5
-*.joblib
-*.model
-models/
-saved_models/
+# Model files - KEEP THESE (needed for deployment)
+# *.pkl  # Commented out - models needed for Streamlit deployment
+# *.h5
+# *.hdf5
+# *.joblib
+# *.model
+# models/
+# saved_models/
 
 # Data files (if large)
 *.csv
