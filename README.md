@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
   <img src="https://img.shields.io/badge/Best_model-Random_Forest-be123c?style=for-the-badge" alt="Best model"/>
-  <img src="https://img.shields.io/badge/Accuracy-79.2%-e11d48?style=for-the-badge" alt="Accuracy"/>
+  <img src="https://img.shields.io/badge/Accuracy-79.2%25-e11d48?style=for-the-badge" alt="Accuracy"/>
   <img src="https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge" alt="License"/>
 </p>
 
