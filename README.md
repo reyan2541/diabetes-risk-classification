@@ -1,7 +1,25 @@
-# Diabetes Classification Using Machine Learning Models
+<p align="center">
+  <img src=".github/assets/banner.png" alt="Diabetes Risk Classification" width="100%"/>
+</p>
 
-**Author:** Anwar Gashaw  
-**ID:** GSR/8817/18  
+<h1 align="center">Diabetes Risk Classification</h1>
+
+<p align="center"><i>The complete 11-step ML process on the Pima Indians dataset, from EDA to a tuned model</i></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Best_model-Random_Forest-be123c?style=for-the-badge" alt="Best model"/>
+  <img src="https://img.shields.io/badge/Accuracy-79.2%-e11d48?style=for-the-badge" alt="Accuracy"/>
+  <img src="https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge" alt="License"/>
+</p>
+
+<p align="center">
+  <a href="#-project-overview"><b>Results</b></a> · <a href="#-ml-process-implementation"><b>Pipeline</b></a> · <a href="#-quick-start"><b>Quick start</b></a> · <a href="https://my-portfolio-main-anwar.vercel.app"><b>Author</b></a>
+</p>
+
+---
+
 **Course:** Machine Learning Assignment 1 (The ML Process)  
 **Dataset:** Pima Indians Diabetes Dataset
 
@@ -304,7 +322,6 @@ streamlit run app.py
 ## 👤 Author Information
 
 **Name:** Anwar Gashaw  
-**ID:** GSR/8817/18  
 **Course:** Machine Learning  
 **Assignment:** ML Process (Assignment 1)
 
@@ -312,6 +329,18 @@ streamlit run app.py
 
 **Last Updated:** November 2024
 
+---
 
+## 👤 Author
 
+**Anwar Gashaw Yimam**: AI Engineer & Full-Stack Developer · MSc in Artificial Intelligence, Addis Ababa University
 
+<p>
+  <a href="https://my-portfolio-main-anwar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/anwar-gashaw-yimam-518335260/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/reyan2541"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
+
+## 📄 License
+
+Released under the [MIT License](LICENSE). If this project helped you, consider giving it a ⭐.
